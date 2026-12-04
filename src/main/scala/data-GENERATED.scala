@@ -256,7 +256,7 @@ Prog|2026-12-04|fre|10:15|ProgLabb |D1.02|Beta    |SOG
 Prog|2026-12-04|fre|10:15|ProgLabb |D1.03|Falk    |AXF       
 Prog|2026-12-04|fre|10:15|ProgLabb |D1.04|Gamma   |VIB       
 Prog|2026-12-04|fre|10:15|ProgLabb |D1.05|Ravel   |AXE       
-Prog|2026-12-04|fre|10:15|ProgLabb |D1.06|Val     |ANM       
+Prog|2026-12-04|fre|10:15|ProgLabb |D1.06|Val     |???       
 Prog|2026-12-04|fre|10:15|ProgLabb |D1.07|Varg    |ERE       
 Prog|2026-12-04|fre|10:15|ProgLabb |XA1  |Ambulans|WIS       
 Prog|2026-12-04|fre|10:15|ProgLabb |XA2  |Ambulans|ALW       
@@ -270,7 +270,7 @@ Prog|2026-12-04|fre|13:15|ProgLabb |D1.13|Val     |VAB
 Prog|2026-12-04|fre|13:15|ProgLabb |D1.14|Varg    |WIS       
 Prog|2026-12-04|fre|13:15|ProgLabb |XA1  |Ambulans|SOG       
 Prog|2026-12-04|fre|13:15|ProgLabb |XA2  |Ambulans|ERE       
-Prog|2026-12-04|fre|13:15|ProgLabb |XA3  |Ambulans|AXF       
+Prog|2026-12-04|fre|13:15|ProgLabb |XA3  |Ambulans|ERW       
 Prog|2026-12-04|fre|15:15|ProgLabb |C1.01|Alfa    |LIL       
 Prog|2026-12-04|fre|15:15|ProgLabb |C1.02|Beta    |ERE       
 Prog|2026-12-04|fre|15:15|ProgLabb |C1.03|Falk    |EDJ       
@@ -306,7 +306,7 @@ Prog|2026-12-11|fre|10:15|ProgLabb |D1.03|Falk    |AXF
 Prog|2026-12-11|fre|10:15|ProgLabb |D1.04|Gamma   |VIB       
 Prog|2026-12-11|fre|10:15|ProgLabb |D1.05|Ravel   |AXE       
 Prog|2026-12-11|fre|10:15|ProgLabb |D1.06|Val     |VAB       
-Prog|2026-12-11|fre|10:15|ProgLabb |D1.07|Varg    |ANM       
+Prog|2026-12-11|fre|10:15|ProgLabb |D1.07|Varg    |???       
 Prog|2026-12-11|fre|10:15|ProgLabb |XA1  |Ambulans|ALW       
 Prog|2026-12-11|fre|10:15|ProgLabb |XA2  |Ambulans|ALL       
 Prog|2026-12-11|fre|13:15|ProgLabb |D1.08|Alfa    |SAJ       

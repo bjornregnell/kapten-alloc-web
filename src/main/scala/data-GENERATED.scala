@@ -314,7 +314,7 @@ Prog|2026-12-11|fre|13:15|ProgLabb |D1.09|Beta    |ALS
 Prog|2026-12-11|fre|13:15|ProgLabb |D1.10|Falk    |ARH       
 Prog|2026-12-11|fre|13:15|ProgLabb |D1.11|Gamma   |DAA       
 Prog|2026-12-11|fre|13:15|ProgLabb |D1.12|Hacke   |ANM       
-Prog|2026-12-11|fre|13:15|ProgLabb |D1.13|Val     |VAB       
+Prog|2026-12-11|fre|13:15|ProgLabb |D1.13|Val     |ANP       
 Prog|2026-12-11|fre|13:15|ProgLabb |D1.14|Varg    |WIS       
 Prog|2026-12-11|fre|13:15|ProgLabb |XA1  |Ambulans|ALA       
 Prog|2026-12-11|fre|13:15|ProgLabb |XA2  |Ambulans|SOG       

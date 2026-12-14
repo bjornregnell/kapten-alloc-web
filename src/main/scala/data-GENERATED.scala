@@ -301,7 +301,7 @@ Prog|2026-12-10|tor|13:15|Resurstid|D1.12|Alfa    |ANM
 Prog|2026-12-10|tor|13:15|Resurstid|D1.13|Beta    |VAB       
 Prog|2026-12-10|tor|13:15|Resurstid|D1.14|Gamma   |WIS       
 Prog|2026-12-11|fre|10:15|ProgLabb |D1.01|Alfa    |JUA       
-Prog|2026-12-11|fre|10:15|ProgLabb |D1.02|Beta    |WIS       
+Prog|2026-12-11|fre|10:15|ProgLabb |D1.02|Beta    |???       
 Prog|2026-12-11|fre|10:15|ProgLabb |D1.03|Falk    |AXF       
 Prog|2026-12-11|fre|10:15|ProgLabb |D1.04|Gamma   |VIB       
 Prog|2026-12-11|fre|10:15|ProgLabb |D1.05|Ravel   |AXE       
@@ -315,7 +315,7 @@ Prog|2026-12-11|fre|13:15|ProgLabb |D1.10|Falk    |ARH
 Prog|2026-12-11|fre|13:15|ProgLabb |D1.11|Gamma   |DAA       
 Prog|2026-12-11|fre|13:15|ProgLabb |D1.12|Hacke   |ANM       
 Prog|2026-12-11|fre|13:15|ProgLabb |D1.13|Val     |ANP       
-Prog|2026-12-11|fre|13:15|ProgLabb |D1.14|Varg    |WIS       
+Prog|2026-12-11|fre|13:15|ProgLabb |D1.14|Varg    |???       
 Prog|2026-12-11|fre|13:15|ProgLabb |XA1  |Ambulans|ALA       
 Prog|2026-12-11|fre|13:15|ProgLabb |XA2  |Ambulans|SOG       
 Prog|2026-12-11|fre|13:15|ProgLabb |XA3  |Ambulans|ERE       

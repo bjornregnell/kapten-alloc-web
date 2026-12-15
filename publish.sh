@@ -1,8 +1,19 @@
 scala clean .
 scala run bump-version.sc
 sbt "clean;fastLinkJS"
-scp target/js/main.js $LUCATID@fileadmin.cs.lth.se:pgk/kaptenalloc/.
-scp index.html $LUCATID@fileadmin.cs.lth.se:pgk/kaptenalloc/.
+
+# fileadmin.cs.lth.se is only reachable from the LU network or via VPN (since 2026-12). Off VPN,
+# scp does not fail fast: it waits for the TCP timeout, often a minute or more per call. So probe
+# the ssh port first, with a 5 s limit, and skip the fileadmin copy with a hint instead of hanging.
+# A plain TCP probe tests the network only, not login, so it works with any ssh auth setup.
+# ConnectTimeout on scp guards against a connection that dies after the probe.
+if timeout 5 bash -c '</dev/tcp/fileadmin.cs.lth.se/22' 2>/dev/null
+then
+  scp -o ConnectTimeout=10 target/js/main.js index.html $LUCATID@fileadmin.cs.lth.se:pgk/kaptenalloc/.
+else
+  echo "!!! fileadmin.cs.lth.se is not reachable: turn on LU VPN (or use the LU network) and re-run."
+  echo "    SKIPPING the fileadmin copy; the GitHub Pages step below still runs."
+fi
 
 # Also publish to GitHub Pages. Since 2026-12 fileadmin.cs.lth.se is only reachable from the LU
 # network or via VPN, so students without VPN use https://lunduniversity.github.io/pgk/kaptenalloc/

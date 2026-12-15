@@ -330,7 +330,7 @@ Prog|2026-12-11|fre|15:15|ProgLabb |XA2  |Ambulans|VAB
 Prog|2026-12-11|fre|15:15|ProgLabb |XA3  |Ambulans|SOG       
 Prog|2026-12-16|ons|13:15|Resurstid|D1.01|Falk    |JUA       
 Prog|2026-12-16|ons|13:15|Resurstid|D1.02|Ravel   |SOG       
-Prog|2026-12-16|ons|13:15|Resurstid|D1.03|Val     |AXF       
+Prog|2026-12-16|ons|13:15|Resurstid|D1.03|Val     |ERW       
 Prog|2026-12-16|ons|13:15|Resurstid|D1.04|Varg    |ANM       
 Prog|2026-12-16|ons|13:15|Resurstid|D1.05|Elg     |AXE       
 Prog|2026-12-16|ons|13:15|Resurstid|D1.06|Elgkalv |WIS       
@@ -342,7 +342,7 @@ Prog|2026-12-16|ons|13:15|Resurstid|D1.11|Gamma   |DAA
 Prog|2026-12-17|tor|13:15|Resurstid|C1.01|Falk    |LIL       
 Prog|2026-12-17|tor|13:15|Resurstid|C1.02|Hacke   |JUA       
 Prog|2026-12-17|tor|13:15|Resurstid|C1.03|Panter  |ALA       
-Prog|2026-12-17|tor|13:15|Resurstid|C1.04|Ravel   |AXF       
+Prog|2026-12-17|tor|13:15|Resurstid|C1.04|Ravel   |ERW       
 Prog|2026-12-17|tor|13:15|Resurstid|C1.05|Val     |ANP       
 Prog|2026-12-17|tor|13:15|Resurstid|C1.06|Varg    |ALL       
 Prog|2026-12-17|tor|13:15|Resurstid|D1.12|Alfa    |ANM       
